@@ -1,4 +1,3 @@
-
 # ifndef _SJTU_CPP_FINAL_SRC_HPP_
 # define _SJTU_CPP_FINAL_SRC_HPP_
 
